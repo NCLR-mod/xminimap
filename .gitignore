@@ -1,0 +1,7 @@
+target/
+*.hmod
+mod.wasm
+.horizon/
+.DS_Store
+__pycache__/
+*.pyc

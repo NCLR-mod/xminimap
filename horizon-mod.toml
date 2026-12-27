@@ -1,0 +1,14 @@
+id = "xminimap"
+name = "Xaero's Minimap (Rust port)"
+version = "0.2.0"
+description = "Xaero's Minimap 风格小地图：四角/大小/方形圆形/缩放/旋转/坐标/群系/边框、实体雷达、路径点与死亡点、全屏世界地图、中文设置界面与自动保存。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+load_before = ["minimap", "tweakeroo"]
+
+[wasm]
+sha512 = "607e4cd9e40460bdaccdf0bb1a76f12b047c7bea421b590532b7a5379d68febda81e33e091c3290d1d9ee8dfcbea757787a0069271c68ca42ac6aebedb7e6f85"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
